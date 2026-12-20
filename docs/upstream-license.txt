@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/FPV-Rover-V20/ by markus.purtz.
+Covers the article text, the 31 attached STL, the attached OpenTX model file (rover v2.0.eepe) and the author photos.
+Design lineage: FPV-Rover V1 (thing 1240754) is a remix of Drogerdy 2.0 / Drogerdy by timmiclark (CC BY-SA).
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
