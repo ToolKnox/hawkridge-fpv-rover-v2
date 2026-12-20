@@ -163,6 +163,8 @@ Charge the LiPo only on a balance charger, outside the rover, on a fire-safe sur
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-fpv-rover-v2/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=fpv-rover-v2)
 - [Bill of Material (PDF)](docs/3D%20Printed%20FPV%20RC%20Tank%20Rover%20V2%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/3D%20Printed%20FPV%20RC%20Tank%20Rover%20V2%20-%20Build%20Guide.pdf)
 
